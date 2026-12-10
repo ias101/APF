@@ -1,0 +1,4 @@
+src/tune_lgbm.py --folds F3 --modes direct --jobs 16 --out lgbm_tuning_F3_direct.csv
+src/tune_lgbm.py --folds F3 --modes recursive --jobs 16 --out lgbm_tuning_F3_recursive.csv
+src/tune_lgbm.py --folds F4 --modes direct --jobs 16 --out lgbm_tuning_F4_direct.csv
+src/tune_lgbm.py --folds F4 --modes recursive --jobs 16 --out lgbm_tuning_F4_recursive.csv

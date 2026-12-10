@@ -1,0 +1,16 @@
+# Environment and caches
+.venv/
+__pycache__/
+*.pyc
+logs/
+
+# Data files (M5 / course data, not redistributed)
+/*.csv
+
+# Course material
+/project description.pdf
+/Grading schema.png
+
+# Results and presentation material (this repository holds code and README only)
+outputs/
+presentation/

@@ -1,0 +1,6 @@
+src/run_cv.py nn --folds F1
+src/run_cv.py nn --folds F2
+src/run_cv.py nn --folds F3
+src/run_cv.py nn --folds F4
+src/run_cv.py nn --folds F5
+src/run_cv.py nn --folds TEST

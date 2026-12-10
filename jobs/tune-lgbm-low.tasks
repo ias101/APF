@@ -1,0 +1,4 @@
+src/tune_lgbm.py --folds F3 --modes direct --jobs 16 --checkpoints 50,100 --out lgbm_tuning_F3_direct_low.csv
+src/tune_lgbm.py --folds F3 --modes recursive --jobs 16 --checkpoints 50,100 --out lgbm_tuning_F3_recursive_low.csv
+src/tune_lgbm.py --folds F4 --modes direct --jobs 16 --checkpoints 50,100 --out lgbm_tuning_F4_direct_low.csv
+src/tune_lgbm.py --folds F4 --modes recursive --jobs 16 --checkpoints 50,100 --out lgbm_tuning_F4_recursive_low.csv

@@ -1,0 +1,6 @@
+src/run_cv.py stats --folds F1 --jobs 32
+src/run_cv.py stats --folds F2 --jobs 32
+src/run_cv.py stats --folds F3 --jobs 32
+src/run_cv.py stats --folds F4 --jobs 32
+src/run_cv.py stats --folds F5 --jobs 32
+src/run_cv.py stats --folds TEST --jobs 32

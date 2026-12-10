@@ -1,0 +1,4 @@
+src/tune_nn.py --fold F3 --loss tweedie
+src/tune_nn.py --fold F3 --loss squared
+src/tune_nn.py --fold F4 --loss tweedie
+src/tune_nn.py --fold F4 --loss squared

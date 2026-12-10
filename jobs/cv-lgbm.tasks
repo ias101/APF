@@ -1,0 +1,6 @@
+src/run_cv.py lgbm --folds F1 --jobs 16
+src/run_cv.py lgbm --folds F2 --jobs 16
+src/run_cv.py lgbm --folds F3 --jobs 16
+src/run_cv.py lgbm --folds F4 --jobs 16
+src/run_cv.py lgbm --folds F5 --jobs 16
+src/run_cv.py lgbm --folds TEST --jobs 16
